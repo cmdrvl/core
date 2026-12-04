@@ -52,3 +52,7 @@ cargo tree -e normal --target all   # only blake3, sha2, hmac, serde, serde_json
 ```
 
 Test fixtures are copies from other repositories; see `tests/fixtures/FIXTURES.md`.
+
+---
+
+*Part of the open-source [CMD+RVL](https://cmdrvl.com) verification spine ([interactive CLI demos](https://cmdrvl.com/tools/) · [hosted MCP servers](https://cmdrvl.com/mcp-servers/)).*
